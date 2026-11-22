@@ -1,6 +1,6 @@
 # Catatan Tim - Layanan Antrean Kampus
 
-Proyek Mata Kuliah TI3510 Dasar-Dasar DevOps dan Otomasi
+Proyek Mata Kuliah TI3510 Dasar-Dasar DevOps
 
 ## Susunan Anggota dan Peran
 1. Saparida (Ketua Tim / Administrator)
