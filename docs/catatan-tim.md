@@ -3,10 +3,10 @@
 Proyek Mata Kuliah TI3510 Dasar-Dasar DevOps
 
 ## Susunan Anggota dan Peran
-1. Saparida (Ketua Tim / Administrator)
-2. Gustina Dini R.H (Anggota Tim)
-3. 
-4. 
+1. Saparida (Ketua / Administrator)
+2. Gustina Dini R.H (Anggota)
+3. Khairun Nisa (Anggota)
+4. M. As'ari (Anggota)
 
 ## Aturan Kerja Tim
 - Setiap anggota wajib menggunakan akun Linux (VPS) dan akun GitHub masing-masing.
